@@ -117,24 +117,26 @@ development, organised by course with a README in each folder.
 <tr>
 <td width="50%" valign="top">
 
-### 🧑‍💻 [SYBCA-AI Git & GitHub](https://github.com/hitgalani/SYBCA-AI_Git_GitHub)
+### 🌳 [ML-Project](https://github.com/hitgalani/ML-Project)
 
-Hands-on Git and GitHub practice: commits, branches, merging and pull
-requests, from my college course.
+Small, runnable decision-tree examples for learning supervised machine
+learning with student performance data.
 
-`Git` `GitHub` `Pull requests`
+`Python` `Pandas` `scikit-learn` `Matplotlib`
 
-[View project →](https://github.com/hitgalani/SYBCA-AI_Git_GitHub)
+[View project →](https://github.com/hitgalani/ML-Project)
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Chatbot experiments
+### 🤖 [Lab-ChatBot](https://github.com/hitgalani/Lab-ChatBot)
 
-Chatbot versions built with NLTK and machine learning (TF-IDF, Naive Bayes).
-This work is kept in a private repository for now.
+Beginner-friendly terminal chatbot lessons covering greetings, loops,
+conditionals, recommendations, and basic input validation.
 
-`Python` `NLTK` `scikit-learn`
+`Python` `Standard library` `Learning projects`
+
+[View project →](https://github.com/hitgalani/Lab-ChatBot)
 
 </td>
 </tr>
